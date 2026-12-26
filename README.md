@@ -19,7 +19,7 @@ FlashQuill 闪羽是一款追求极致性能与轻量化的 macOS 离线语音�
 
 ## 离线识别性能
 
-在 Apple M6 上，我们用 120 条中英文录音做了三轮测试。与 X-ASR 和 SenseVoice Small 的原版 ONNX 模型相比，闪羽的**识别延迟降低 56.3% 至 72.3%**，**引擎峰值内存减少超过 98%**。
+三款引擎均使用 **Apple M6 的 CPU** 进行推理，分别用同一组 120 条中英文录音测试三轮。与 X-ASR 和 SenseVoice Small 的原版 ONNX 模型相比，闪羽的**识别延迟降低 56.3% 至 72.3%**，**引擎峰值内存减少超过 98%**。
 
 <p align="center">
   <img src="docs/brand/speed-zh.svg" width="840" alt="按闪羽、原版 X-ASR ONNX、原版 SenseVoice Small ONNX 的顺序，识别延迟中位数分别为 28.98、66.37、104.68 毫秒，引擎峰值内存为 13.53、736.38、910.08 MB，单条平均 CPU 耗时为 51.65、156.55、210.27 毫秒。">

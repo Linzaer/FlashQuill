@@ -19,7 +19,7 @@ FlashQuill is a fast, lightweight offline dictation app for macOS. Built on [X-A
 
 ## Offline transcription performance
 
-We ran 120 English, Chinese and mixed-language clips three times on an Apple M6. Compared with the stock ONNX versions of X-ASR and SenseVoice Small, FlashQuill cut **median latency by 56.3–72.3%** and **peak engine memory by over 98%**.
+All three engines ran inference on the **Apple M6 CPU**. We tested each engine three times on the same 120 English, Chinese and mixed-language clips. Compared with the stock ONNX versions of X-ASR and SenseVoice Small, FlashQuill cut **median latency by 56.3–72.3%** and **peak engine memory by over 98%**.
 
 <p align="center">
   <img src="docs/brand/speed-en.svg" width="840" alt="FlashQuill, stock X-ASR ONNX and stock SenseVoice Small ONNX, respectively. Median latency was 28.98, 66.37 and 104.68 ms. Peak engine memory was 13.53, 736.38 and 910.08 MB. Mean CPU time per clip was 51.65, 156.55 and 210.27 ms.">

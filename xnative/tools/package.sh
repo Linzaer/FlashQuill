@@ -43,6 +43,17 @@ clang -fobjc-arc -framework AppKit tools/iconset.m -o "$tmp/iconset"
 "$tmp/iconset" ../src-tauri/icons/flashquill.svg "$tmp/AppIcon.iconset"
 iconutil -c icns "$tmp/AppIcon.iconset" -o "$res/AppIcon.icns"
 cp "$build/xasr-mac" "$build/xasr" "$bin/"
+# Rust debug records can contain the absolute path of the local toolchain.
+# Strip only the staged copies before signing, then check raw Mach-O bytes.
+/usr/bin/strip -S "$bin/xasr-mac" "$bin/xasr"
+for executable in "$bin/xasr-mac" "$bin/xasr"; do
+    if LC_ALL=C /usr/bin/grep -aFq -e '/Users/' -e '/private/var/folders/' "$executable"; then
+        echo "Local build path found in ${executable##*/}. Packaging stopped." >&2
+        exit 1
+    else
+        [[ $? == 1 ]] || exit 1
+    fi
+done
 cp -c "$build/model.xai" "$res/" 2>/dev/null || cp "$build/model.xai" "$res/"
 chmod 644 "$res/model.xai"
 cp "$tokens" resources/ai-programming.txt THIRD_PARTY.md "$res/"
