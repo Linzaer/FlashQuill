@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="docs/brand/flashquill.png" width="96" alt="闪羽">
+  <picture>
+    <source media="(max-width: 510px)" srcset="docs/brand/banner-zh-mobile.png">
+    <img src="docs/brand/banner-zh.png" width="838" alt="FlashQuill 闪羽 · 轻若羽翼，声落成文。">
+  </picture>
 </p>
-<h1 align="center">FlashQuill 闪羽</h1>
-<p align="center"><strong>轻若羽翼，声落成文。</strong></p>
 <p align="center">
   <img src="docs/brand/badges/version.svg" alt="version: v0.4.0-beta.1">
   <a href="LICENSE"><img src="docs/brand/badges/mit.svg" alt="license: MIT"></a>

@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="docs/brand/flashquill.png" width="96" alt="FlashQuill">
+  <picture>
+    <source media="(max-width: 510px)" srcset="docs/brand/banner-en-mobile.png">
+    <img src="docs/brand/banner-en.png" width="838" alt="FlashQuill · Light as a feather, swift as speech.">
+  </picture>
 </p>
-<h1 align="center">FlashQuill</h1>
-<p align="center"><strong>Light as a feather, swift as speech.</strong></p>
 <p align="center">
   <img src="docs/brand/badges/version.svg" alt="version: v0.4.0-beta.1">
   <a href="LICENSE"><img src="docs/brand/badges/mit.svg" alt="license: MIT"></a>
