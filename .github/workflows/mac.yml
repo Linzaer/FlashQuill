@@ -1,0 +1,35 @@
+name: macOS
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event.repository.private == false
+    runs-on: macos-26
+    timeout-minutes: 20
+    env:
+      RUSTUP_TOOLCHAIN: stable
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Check toolchain
+        run: |
+          test "$(uname -m)" = arm64
+          xcrun clang --version
+          rustc --version
+      - name: Test dictation and text processing
+        run: cargo test --manifest-path core/Cargo.toml --locked
+      - name: Compile native app and CLI
+        run: make -C xnative -j3 app
+      - name: Test hotword scoring and settings
+        run: |
+          make -C xnative check-bias
+          make -C xnative check-settings
+          bash tests/mac/languages.sh

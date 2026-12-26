@@ -1,0 +1,7 @@
+# Tested Python 3.12 build and evaluation environment. Runtime is native.
+numpy==2.5.5
+onnx==1.23.2
+soundfile==0.14.0
+rapidfuzz==3.14.7
+pyarrow==26.0.1
+sherpa-onnx==2.0.4

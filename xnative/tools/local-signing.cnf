@@ -1,0 +1,10 @@
+[req]
+distinguished_name=dn
+x509_extensions=extensions
+prompt=no
+[dn]
+CN=XASR Native Local Development
+[extensions]
+basicConstraints=critical,CA:FALSE
+keyUsage=critical,digitalSignature
+extendedKeyUsage=critical,codeSigning

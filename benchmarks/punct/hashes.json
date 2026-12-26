@@ -1,0 +1,39 @@
+{
+  "plain": {
+    "encoder-epoch-99-avg-1.int8.onnx": {
+      "bytes": 161015628,
+      "sha256": "fea6a8d0066b327401b603a7deff24e685379f523771bafd5127aa572018951c"
+    },
+    "decoder-epoch-99-avg-1.onnx": {
+      "bytes": 11309084,
+      "sha256": "fd2ac10c5936a1411f7a68e669e8cfec882b17791dd2ca44ab9baf69bb8ab855"
+    },
+    "joiner-epoch-99-avg-1.int8.onnx": {
+      "bytes": 2581422,
+      "sha256": "82e88dad29301e29144565cd3b7347fa163f07ddb30ea60346b7c4c536adf4ba"
+    },
+    "tokens.txt": {
+      "bytes": 59240,
+      "sha256": "ad0df596d9cc60c90795409549ccf7d1c4f901bdc060dd6b2b067d9ef2fddfaf"
+    }
+  },
+  "punct": {
+    "encoder-epoch-99-avg-1.int8.onnx": {
+      "bytes": 161015713,
+      "sha256": "7f6aa62056efd8af9da13e0faa81cd3f284d2fb2e3b63de56fd2dfd3450910dc"
+    },
+    "decoder-epoch-99-avg-1.onnx": {
+      "bytes": 11309084,
+      "sha256": "72f47405d3c1033bebccbef82f90071e7b4ba3e71b9c986f2b74244b25723aed"
+    },
+    "joiner-epoch-99-avg-1.int8.onnx": {
+      "bytes": 2581422,
+      "sha256": "aedb7fa697b2ab43f20499826fff7c997eea7d67db77be97769aeeeb726e63b3"
+    },
+    "tokens.txt": {
+      "bytes": 58806,
+      "sha256": "b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c"
+    }
+  },
+  "manifest_sha256": "7714144ae688153aa731c69f836ca597e57718468eba4dc5e5ee9aee7ce339b1"
+}
